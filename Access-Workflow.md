@@ -22,3 +22,9 @@ I think this is what they use to pull in the Excel files from Step 1.
 * Seemingly, this could be replaced by a pull from HPINV if they are given a way to provide the Specialty (and TypeID?).
 * Since we're not sure where the Recruiters file is coming from, we don't know if an import will be required for that (as opposed to a DB pull).
 * A unique ID is assigned to each person, I assume during this import.  I believe it is regenerated each year, such that each person will have a different ID every year?
+
+## Step 3: frmExport
+Now it's time to create the survey labels.  
+
+![2017_04_19_12_39_04_clipboard](https://cloud.githubusercontent.com/assets/18190568/25193577/3500d062-24fd-11e7-9d4e-19620e5e3405.png)
+
