@@ -28,3 +28,6 @@ Now it's time to create the survey labels.
 
 ![2017_04_19_12_39_04_clipboard](https://cloud.githubusercontent.com/assets/18190568/25193577/3500d062-24fd-11e7-9d4e-19620e5e3405.png)
 
+* Presumably, "Survey Year" would correspond to the "survey_year" from the Excel file.
+* Label formats are different for envelope vs survey.
+* They are printing to Avery 5162 labels.  How do we want to handle in web app?
