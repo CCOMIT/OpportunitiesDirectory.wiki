@@ -6,6 +6,7 @@
 ### Physicians (see FM list for Access upload 2016.xls)
 * It looks like they're using AdHocDataPullByType.rdl in HPINV to generate the physician list
 * Then they chop out the columns they don't want, and the specialties they don't want.
+* They add a "survey_year" column which is populated manually for each row.
 * They appear to rename "Specialty" to "Survey_type".
 * Phone is converted to "999 999 9999" format.  I believe they said this is important.
 
