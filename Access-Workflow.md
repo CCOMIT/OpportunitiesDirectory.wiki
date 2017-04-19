@@ -19,5 +19,5 @@ I think this is what they use to pull in the Excel files from Step 1.
 
 * Apparently, there is some manipulation of the source file before it is imported.
 * Seemingly, this could be replaced by a pull from HPINV if they are given a way to provide the Specialty (and TypeID?).
-
-
+* Since we're not sure where the Recruiters file is coming from, we don't know if an import will be required for that (as opposed to a DB pull).
+* A unique ID is assigned to each person, I assume during this import.  I believe it is regenerated each year, such that each person will have a different ID every year?
