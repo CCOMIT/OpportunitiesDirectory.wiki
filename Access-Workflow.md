@@ -31,3 +31,11 @@ Now it's time to create the survey labels.
 * Presumably, "Survey Year" would correspond to the "survey_year" from the Excel file.
 * Label formats are different for envelope vs survey.
 * They are printing to Avery 5162 labels.  How do we want to handle in web app?
+* "Export Roster" sends the file to a fixed location.  I don't think we can do that?
+
+
+## Step 4: New Design-Search
+Once the surveys start coming back, we need to record the contact(s).  
+
+![2017_04_19_12_30_00_clipboard](https://cloud.githubusercontent.com/assets/18190568/25193217/f0ce963c-24fb-11e7-9a7c-21a414ac9ace.png)
+
