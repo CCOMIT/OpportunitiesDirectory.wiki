@@ -2,14 +2,20 @@
 ![2017_04_19_12_12_43_clipboard](https://cloud.githubusercontent.com/assets/18190568/25192972/e9b44776-24fa-11e7-810e-a984a040d52b.png)  
 
 ## Step 1: Excel source files
+
 ### Physicians (see FM list for Access upload 2016.xls)
 * It looks like they're using AdHocDataPullByType.rdl in HPINV to generate the physician list
 * Then they chop out the columns they don't want, and the specialties they don't want.
 * They appear to rename "Specialty" to "Survey_type".
 * Phone is converted to "999 999 9999" format.  I believe they said this is important.
 
+### Recruiters
+* Waiting for feedback on how this file is generated.
 
-## Step 1: New Design-Mailing List Load
+## Step 2: New Design-Mailing List Load
+I think this is what they use to pull in the Excel files from Step 1.
+![2017_04_19_12_28_23_clipboard](https://cloud.githubusercontent.com/assets/18190568/25193166/bb393b76-24fb-11e7-8d94-9a5f830793e6.png)
+
 
 # New Design-Mailing List Load
 This is where
