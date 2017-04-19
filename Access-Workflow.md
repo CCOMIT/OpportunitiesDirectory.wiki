@@ -13,9 +13,11 @@
 * Waiting for feedback on how this file is generated.
 
 ## Step 2: New Design-Mailing List Load
-I think this is what they use to pull in the Excel files from Step 1.
+I think this is what they use to pull in the Excel files from Step 1.  
+
 ![2017_04_19_12_28_23_clipboard](https://cloud.githubusercontent.com/assets/18190568/25193166/bb393b76-24fb-11e7-8d94-9a5f830793e6.png)
 
+* Apparently, there is some manipulation of the source file before it is imported.
+* Seemingly, this could be replaced by a pull from HPINV if they are given a way to provide the Specialty (and TypeID?).
 
-# New Design-Mailing List Load
-This is where
+
