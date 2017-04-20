@@ -46,3 +46,7 @@ Once the surveys start coming back, we need to record the contact(s).  We start 
 * If creating new survey, can't create Openings.
 * Start off as blank each year, but show previous year's contact(s) and allow to copy.
 * How are they adding multiple contacts?
+
+## Step 5: Directory by Type
+After the contacts have all been entered, we
+![2017_04_19_12_39_04_clipboard](https://cloud.githubusercontent.com/assets/18190568/25193577/3500d062-24fd-11e7-9d4e-19620e5e3405.png)
