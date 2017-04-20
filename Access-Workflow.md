@@ -56,7 +56,7 @@ After the contacts have all been entered, we can create the directory output fil
 * Export files go directly to My Documents.
 
 
-## Bonus item: New Design-Deferral Form
+## Bonus: New Design-Deferral Form
 This was not discussed.  Is it needed?  
 
 ![2017_04_19_12_47_42_clipboard](https://cloud.githubusercontent.com/assets/18190568/25193998/991ff19e-24fe-11e7-91e2-9bcc133909e6.png)
