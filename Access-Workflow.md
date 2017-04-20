@@ -35,7 +35,10 @@ Now it's time to create the survey labels.
 
 
 ## Step 4: New Design-Search
-Once the surveys start coming back, we need to record the contact(s).  
+Once the surveys start coming back, we need to record the contact(s).  We start by searching for the survey.
 
 ![2017_04_19_12_30_00_clipboard](https://cloud.githubusercontent.com/assets/18190568/25193217/f0ce963c-24fb-11e7-9a7c-21a414ac9ace.png)
+* Not sure if we need to accommodate the Create New Survey button?
+
+![2017_04_19_12_32_55_clipboard](https://cloud.githubusercontent.com/assets/18190568/25193338/60f49e8e-24fc-11e7-8430-9754acb83a80.png)
 
