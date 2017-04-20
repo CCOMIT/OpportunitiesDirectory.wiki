@@ -32,7 +32,7 @@ Now it's time to create the survey labels.
 * Label formats are different for envelope vs survey.
 * They are printing to Avery 5162 labels.  How do we want to handle in web app?
 * "Export Roster" sends the file to a fixed location.  I don't think we can do that?
-
+* What is the difference between "First" and "Second" Mailing Type?
 
 ## Step 4: New Design-Search
 Once the surveys start coming back, we need to record the contact(s).  We start by searching for the survey.
@@ -48,5 +48,10 @@ Once the surveys start coming back, we need to record the contact(s).  We start 
 * How are they adding multiple contacts?
 
 ## Step 5: Directory by Type
-After the contacts have all been entered, we
-![2017_04_19_12_39_04_clipboard](https://cloud.githubusercontent.com/assets/18190568/25193577/3500d062-24fd-11e7-9d4e-19620e5e3405.png)
+After the contacts have all been entered, we can create the directory output file.  
+
+![2017_04_19_12_40_55_clipboard](https://cloud.githubusercontent.com/assets/18190568/25193664/77de10c0-24fd-11e7-9c43-fbc20cdb10c3.png)  
+
+* Generate with bottom items already in bold, if possible.
+* Export files go directly to My Documents.
+
