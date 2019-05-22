@@ -1,6 +1,7 @@
 #### Survey Recipients
 * These are mostly pulled in from HPINV
 * They can add recipients from OppDir, but only of type CEO or Admin/Recruiter
+* Survey IDs "disappear" at the end of the calendar(?) year.
 * To generate Survey IDs, they have to do a Roster Export from Reports view, and check the "Generate survey IDs" box.
 * **Presumably, they are snail-mailing the survey at this point?  I assume they use the Roster Export to generate labels.**
 * Once a Survey ID has been generated for someone, you can open their record and enter the responses on the Response tab.
@@ -16,7 +17,7 @@
 * **Directory Export** is used to generate the source content for the directory
 
 #### Admin
-* Everything is standard here, except for **Bed Counts**
+* Everything is standard here, except for **Bed Counts**.  Bed Counts only come into play with the **Directory Export** report (I think).
 * Looks like the Bed Counts can only be updated via the Import Bed Counts feature
 
 
